@@ -46,19 +46,19 @@ class Arsip extends CI_Controller
         }
 
         $this->load->view('arsip', [
-            'tab'             => $tab,
-            'q'               => $q,
-            'tipe'            => $tipe,
-            'tabs'            => Arsip_model::TAB,
-            'opsiTipe'        => Arsip_model::OPSI_TIPE,
-            'kategoriPerJenis'=> Arsip_model::KATEGORI_PER_JENIS,
-            'labelKategori'   => Arsip_model::LABEL_KATEGORI,
-            'items'           => $this->Arsip_model->cari_arsip($tab, $q, $tipe, 200),
-            'suratMasukList'  => $this->Arsip_model->get_dropdown_surat_masuk(300),
-            'suratKeluarList' => $this->Arsip_model->get_dropdown_surat_keluar(300),
-            'monitoringList'  => $this->Arsip_model->get_dropdown_monitoring(300),
-            'flashSuccess'    => (string) $this->session->flashdata('success'),
-            'flashError'      => (string) $this->session->flashdata('error'),
+            'tab'              => $tab,
+            'q'                => $q,
+            'tipe'             => $tipe,
+            'tabs'             => Arsip_model::TAB,
+            'opsiTipe'         => Arsip_model::OPSI_TIPE,
+            'kategoriPerJenis' => Arsip_model::KATEGORI_PER_JENIS,
+            'labelKategori'    => Arsip_model::LABEL_KATEGORI,
+            'items'            => $this->Arsip_model->cari_arsip($tab, $q, $tipe, 200),
+            'suratMasukList'   => $this->Arsip_model->get_dropdown_surat_masuk(300),
+            'suratKeluarList'  => $this->Arsip_model->get_dropdown_surat_keluar(300),
+            'monitoringList'   => $this->Arsip_model->get_dropdown_monitoring(300),
+            'flashSuccess'     => (string) $this->session->flashdata('success'),
+            'flashError'       => (string) $this->session->flashdata('error'),
         ]);
     }
 
