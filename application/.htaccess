@@ -1,0 +1,15 @@
+Options -Indexes
+
+<FilesMatch "^(database\.sql|README.*\.txt|\.env.*|\.git.*)$">
+  Require all denied
+</FilesMatch>
+
+RewriteEngine On
+
+# Blokir akses langsung ke folder internal
+RewriteRule ^(application|system|storage)(/|$) - [F,L]
+
+# Rewrite CI3
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L]
