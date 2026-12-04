@@ -76,11 +76,19 @@ $query_builder = TRUE;
 $db['default'] = array(
 	'dsn'	=> '',
 	'hostname' => '127.0.0.1',
+<<<<<<< HEAD
 	'username' => 'postgres',
 	'password' => '',
 	'database' => 'db_administrasi_surat',
 	'dbdriver' => 'postgre',
 	'port' => '5432',
+=======
+	'username' => 'USERNAME',
+	'password' => 'PASSWORD',
+	'database' => 'db_administrasi_surat',
+	'dbdriver' => 'postgre',
+'port' => '5432',
+>>>>>>> cf49a8bda26b0577c541eea689c70a2c840717db
 	'dbprefix' => '',
 	'pconnect' => FALSE,
 	'db_debug' => (ENVIRONMENT !== 'production'),
@@ -94,4 +102,5 @@ $db['default'] = array(
 	'stricton' => FALSE,
 	'failover' => array(),
 	'save_queries' => TRUE
+);
 );

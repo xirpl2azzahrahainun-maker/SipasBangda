@@ -25,7 +25,11 @@ date_default_timezone_set('Asia/Jakarta');
 | a PHP script and you can easily do that on your own.
 |
 */
+<<<<<<< HEAD
 $config['base_url'] = 'http://localhost/sipasbangda/';
+=======
+$config['base_url'] = 'http://localhost/SipasBangda_final/';
+>>>>>>> cf49a8bda26b0577c541eea689c70a2c840717db
 
 /*
 |--------------------------------------------------------------------------
@@ -37,7 +41,11 @@ $config['base_url'] = 'http://localhost/sipasbangda/';
 | variable so that it is blank.
 |
 */
+<<<<<<< HEAD
 $config['index_page'] = 'index.php';
+=======
+$config['index_page'] = '';
+>>>>>>> cf49a8bda26b0577c541eea689c70a2c840717db
 
 /*
 |--------------------------------------------------------------------------
@@ -531,4 +539,8 @@ $config['rewrite_short_tags'] = FALSE;
 | Comma-separated:	'10.0.1.200,192.168.5.0/24'
 | Array:		array('10.0.1.200', '192.168.5.0/24')
 */
+<<<<<<< HEAD
 $config['proxy_ips'] = '';
+=======
+$config['proxy_ips'] = '';
+>>>>>>> cf49a8bda26b0577c541eea689c70a2c840717db

@@ -1,7 +1,13 @@
-<IfModule mod_rewrite.c>
+<<<<<<< HEAD <IfModule mod_rewrite.c>
     RewriteEngine On
     RewriteBase /sipasbangda/
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule ^(.*)$ index.php/$1 [L]
-</IfModule>
+    </IfModule>
+    =======
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [L]
+    >>>>>>> cf49a8bda26b0577c541eea689c70a2c840717db
